@@ -9,7 +9,7 @@ Override the Minecraft working directory (.minecraft)
 SOCKS proxy hostname to route all launcher network traffic through
 
 * `--proxyPort <port>`<br>
-OCKS proxy port. Defaults to 8080. Requires --proxyHost
+SOCKS proxy port. Defaults to 8080. Requires --proxyHost
 
 * `--winTen`<br>
 Forces the launcher to assume the host OS is Windows 10
