@@ -42,4 +42,4 @@ Override the GitHub repo link shown in the About tab sidebar
 Set to true to use a JavaFX WebView for the embedded browser tabs instead of the default fallback. Requires _jfxrt.jar_ present in $JAVA_HOME/lib/
 
 * `net.minecraft.launcher.WindowTitle`<br>
-Override the window title shown in the title bar and taskbar
+Override the launcher window title
