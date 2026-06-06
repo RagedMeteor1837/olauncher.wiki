@@ -43,3 +43,6 @@ Set to true to use a JavaFX WebView for the embedded browser tabs instead of the
 
 * `net.minecraft.launcher.WindowTitle`<br>
 Override the launcher window title
+
+* `dev.figboot.autool.simulateOldRedist`<br>
+Simulates the launchers build date as 1970-01-01. true or false.
