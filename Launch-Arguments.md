@@ -42,7 +42,7 @@ Override the GitHub repo link shown in the About tab sidebar
 Set to true to use a JavaFX WebView for the embedded browser tabs instead of the default fallback. Requires _jfxrt.jar_ present in $JAVA_HOME/lib/
 
 * `net.minecraft.launcher.WindowTitle`<br>
-Override the launcher window title
+Override the launcher window title. Example: -Dnet.minecraft.launcher.WindowTitle="Not OLauncher"
 
 * `dev.figboot.autool.simulateOldRedist`<br>
 Simulates the launchers build date as 1970-01-01. true or false.
